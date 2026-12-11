@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R MIT AM BALL — GEO / XIIO / ROOT</title>
+<style>body{background:#0a0e08;color:#ece1c8;font-family:system-ui,sans-serif;margin:0;padding:20px}h1{color:#e0a81c}.card{border:2px solid #57451a;background:#131709;padding:16px;margin:12px 0}.r{border-color:#e0a81c;background:#1b2110}.ball{display:inline-block;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#e0a81c 45%,#8a6410);text-align:center;line-height:44px;font-weight:900;color:#000}code{color:#2fd6c8}button{background:#e0a81c;border:0;padding:10px 14px;font-weight:800;cursor:pointer}pre{white-space:pre-wrap;background:#000;padding:12px;border:1px solid #33270f}.pos{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid #57451a;padding:6px 10px}</style></head>
+<body>
+<h1>R MIT AM BALL <span class="ball">●</span></h1>
+<p><b>HALT = ZIEL.</b> Nichts gelöscht. r war ALT / Zeuge. Jetzt ist r wieder MITTE / HALTEN.</p>
+<div class="card r"><h2>r.js — 1 Name = 1 Funktion = 1 Datei = 1 Pos</h2>
+<p><b>r = TURM / ROOK = HALTEN.</b> r läuft nicht weg, r springt nicht, r fällt nicht. r hält den Ball in der Mitte.</p>
+<p><b>POS:</b> MITTE 41 — zwischen HOME 40 und BALL.</p>
+<p><b>Regel:</b> Kein JA = kein MOVE. Kein Zeuge = kein Run. r bewegt sich nur mit 1 Befehl: START / EIN SCHRITT / 9 ZU 3 / PRÜFEN / HALT / ZURÜCK.</p>
+<div class="pos"><span class="chip">GEO: axis.json</span><span class="chip">GEO: coords.json</span><span class="chip">GEO: vector.json</span><span class="chip" style="border-color:#e0a81c">r.js — HALTEN</span><span class="chip">BALL ●</span></div>
+</div>
+<div class="card"><h2>GEO</h2><pre>axis.json — ACHSE
+coords.json — ORT / POS
+vector.json — RICHTUNG / WEG
+→ r liest GEO, r hält POS. r bestimmt keine neue Achse.</pre></div>
+<div class="card"><h2>XIIO</h2><pre>1.js / 2.js / 3.js / 3.mode / 4.js / 4e.js
+ID.hrml / README.md / index.html
+modul-marktrolle-12.csv
+q.js
+tp-marktrolle-5.csv / tp-achsen-12.csv / tp-algorithmus-12.csv
+tp-cache-matrix.csv / tp-marktrolle-12.csv / tp-orbit-3.csv
+tp-pipeline-12.csv / tp-x4-matrix.csv
+u.mode / x.js / y.js / yx.js
+→ CSV = ALT / Zeuge. Nicht löschen. JS = Nutzen.
+→ r steht in XIIO als HALTER, nicht als CSV.</pre></div>
+<div class="card"><h2>ROOT</h2><pre>README.md / id.html / index.html / ori.html
+→ ori.html = Zeuge / Ursprung. index.html = Nutzen.
+→ r muss in index.html UND in ori.html als Zeuge stehen.</pre></div>
+<div class="card"><h2>So ist r mit am Ball — 3 Schritte, 1 Befehl pro Mal</h2>
+<ol><li><b>HALTEN:</b> r hält Ball in MITTE. Nichts anderes läuft.</li>
+<li><b>PRÜFEN:</b> GEO stimmt? XIIO stimmt? ROOT stimmt?</li>
+<li><b>EIN SCHRITT:</b> Nur wenn du JA sagst, 1 Schritt mit Ball.</li></ol>
+<p><b>Wenn r nicht mit am Ball ist:</b> Run STOP. Kein Run 3 / 9 / 21 ohne r.</p>
+<button onclick="document.getElementById('zeuge').textContent='ZEUGE: r mit am Ball — GESEHEN / GELESEN / BESTÄTIGT / HALT=ZIEL — '+new Date().toLocaleString('de-DE')">HALTEN bestätigen</button>
+<p id="zeuge"></p>
+<pre id="copy">// KOPIEREN — r.js (Halten, nicht Laufen)
+const R = { name:"r", funktion:"HALTEN", pos:"MITTE 41", rolle:"TURM/ROOK", ball:true };
+function r_halten(){ return { ...R, halt:"ZIEL", zeuge:"r mit am Ball" }; }
+// Kein MOVE ohne JA. Kein Run ohne Zeuge.
+</pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('copy').textContent).then(()=>alert('KOPIERT: r.js'))">KOPIEREN: r.js</button>
+</div>
+<p style="color:#a2936f">1 Name = 1 Funktion = 1 Datei = 1 Pos. ALT bleibt Zeuge.</p>
+</body></html>
